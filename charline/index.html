@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#381b35">
+  <meta name="description" content="Une petite surprise d’anniversaire préparée spécialement pour Charline.">
+  <title>Pour Charline, avec le sourire ✨</title>
+  <style>
+    :root{color-scheme:dark;--plum:#381b35;--berry:#722d55;--pink:#ffc3d6;--cream:#fff5ef;--gold:#f5d38b;--muted:#edccda;--card:rgba(255,245,239,.09)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;min-height:100vh;color:var(--cream);font-family:ui-rounded,"Avenir Next",Avenir,system-ui,sans-serif;background:radial-gradient(ellipse at 75% 14%,#713c62 0,transparent 36%),radial-gradient(ellipse at 18% 80%,#592344 0,transparent 35%),linear-gradient(145deg,#26152a,#381b35 55%,#2a1730);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(1px 1px at 12% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 79% 16%,#fff 99%,transparent),radial-gradient(1px 1px at 54% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 91% 61%,#fff 99%,transparent),radial-gradient(1px 1px at 30% 48%,#fff 99%,transparent);background-size:340px 280px}
+    .wrap{width:min(100% - 36px,1000px);margin:auto;position:relative}.topline{display:flex;justify-content:center;padding:25px 0;color:#f4dce6;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}.hero{min-height:calc(100svh - 68px);display:grid;place-items:center;text-align:center;padding:25px 0 80px}.hero-inner{max-width:740px}.eyebrow{font-size:.9rem;color:var(--pink);letter-spacing:.16em;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:clamp(3.5rem,12vw,7.4rem);font-weight:400;line-height:.95;margin:20px 0 12px;letter-spacing:-.055em}.hero h1 span{display:block;color:var(--pink);font-style:italic}.hero p{max-width:490px;color:#f4dce6;font-size:clamp(1rem,2.7vw,1.2rem);line-height:1.7;margin:22px auto 29px}.button{border:0;border-radius:999px;background:linear-gradient(135deg,#ffd3df,#f5b2c9);color:#431c37;padding:15px 24px;font:700 1rem inherit;cursor:pointer;box-shadow:0 12px 36px #180d25a8;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-2px);box-shadow:0 16px 40px #180d25c9}.button:focus-visible,.tile:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.hint{font-size:.88rem!important;color:#e8c9d7!important;margin-top:14px!important}.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:.85rem;color:#e8c9d7;opacity:.8}
+    .section{padding:78px 0;text-align:center}.section h2{font:400 clamp(2rem,6vw,3.6rem)/1.1 Georgia,serif;margin:10px auto 14px}.section .intro{max-width:570px;margin:0 auto 35px;color:#f0d8e2;line-height:1.7;font-size:1.05rem}.hidden{display:none!important}.reveal{animation:rise .7s both}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .envelope-scene{height:195px;display:grid;place-items:center;margin:10px auto 25px;perspective:600px}.envelope{width:230px;height:145px;position:relative;background:#f8cbda;border-radius:10px;box-shadow:0 20px 55px #130c25aa;cursor:pointer;transition:transform .3s}.envelope:hover{transform:translateY(-5px) rotate(-1deg)}.envelope:before{content:"";position:absolute;inset:0;background:#e9a6c1;clip-path:polygon(0 0,50% 55%,100% 0);transform-origin:top;transition:transform .6s;z-index:2;border-radius:9px}.envelope.open:before{transform:rotateX(180deg);z-index:0}.envelope:after{content:"♥";position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);color:#9c3c66;font-size:2.2rem;z-index:3;transition:opacity .3s}.envelope.open:after{opacity:0}.letter{position:absolute;inset:12px 14px 18px;background:#fff5ef;border-radius:7px;display:grid;place-items:center;color:#71354f;font:italic 1.05rem Georgia,serif;transition:transform .6s;z-index:1}.envelope.open .letter{transform:translateY(-73px)}
+    .surprises{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:38px auto;max-width:850px}.tile{border:1px solid #ffffff25;border-radius:20px;padding:25px 18px;background:var(--card);color:var(--cream);cursor:pointer;min-height:205px;text-align:center;transition:transform .2s,border-color .2s,background .2s}.tile:hover{transform:translateY(-5px);border-color:#ffc3d699;background:#fff5ef16}.tile .icon{font-size:2.4rem;display:block;margin-bottom:14px}.tile strong{display:block;font:400 1.3rem Georgia,serif;margin-bottom:9px}.tile span:last-child{color:#edccda;line-height:1.5;font-size:.95rem}.tile.opened{border-color:#f5d38b88;background:#f5d38b13}.reveal-note{margin:24px auto 0;max-width:650px;min-height:84px;padding:20px 24px;border:1px solid #f5d38b55;border-radius:16px;background:#3b20378c;font:italic 1.15rem/1.6 Georgia,serif;color:#fff0d3;display:grid;place-items:center}
+    .final{padding:74px 0 100px;text-align:center}.final-card{max-width:700px;margin:auto;padding:clamp(28px,6vw,55px);border:1px solid #ffffff2c;border-radius:28px;background:linear-gradient(135deg,#fff5ef11,#ffc3d60b);box-shadow:0 30px 80px #170c24aa}.final-card h2{font:400 clamp(2rem,6vw,3.6rem)/1.1 Georgia,serif;margin:0 0 20px}.final-card p{font-size:1.1rem;line-height:1.8;color:#f4dce6;margin:0 auto 26px;max-width:540px}.signature{color:var(--pink);font:italic 1.3rem Georgia,serif}.tiny{font-size:.85rem;color:#d9baca;margin-top:40px}.confetti{position:fixed;z-index:20;top:-20px;pointer-events:none;animation:fall 3.8s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.15}}
+    @media(max-width:700px){.surprises{grid-template-columns:1fr;max-width:410px}.tile{min-height:145px}.hero{min-height:calc(100svh - 65px)}.section{padding:60px 0}.topline{font-size:.72rem}.wrap{width:min(100% - 28px,1000px)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="topline">Une petite surprise rien que pour toi</header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-inner">
+        <div class="eyebrow">Aujourd’hui, on célèbre quelqu’un de spécial</div>
+        <h1 id="title">Joyeux anniversaire,<span>Charline</span></h1>
+        <p>J’ai préparé quelques petites surprises. Prête à les découvrir une par une ?</p>
+        <button class="button" id="start">Découvrir les surprises</button>
+        <p class="hint">Promis, il suffit de cliquer ✨</p>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Une jolie surprise t’attend plus bas</div>
+    </section>
+    <section class="section hidden" id="letter-section" aria-labelledby="letter-heading">
+      <div class="eyebrow">Surprise n° 1</div><h2 id="letter-heading">Un petit mot pour toi</h2>
+      <p class="intro">Clique sur l’enveloppe pour l’ouvrir.</p>
+      <div class="envelope-scene"><button class="envelope" id="envelope" aria-label="Ouvrir la lettre"><span class="letter">Pour Charline, avec le sourire…</span></button></div>
+      <p id="letter-copy" class="intro hidden">On ne s’est pas encore rencontrés en vrai, mais j’aime bien nos échanges en ligne et j’avais envie de marquer ta journée avec une petite attention. Que cette nouvelle année t’apporte de belles raisons de rire, des projets qui te ressemblent et plein de moments doux. 💌</p>
+      <button class="button hidden" id="to-gifts">Continuer la surprise</button>
+    </section>
+    <section class="section hidden" id="gift-section" aria-labelledby="gift-heading">
+      <div class="eyebrow">Surprise n° 2</div><h2 id="gift-heading">Trois petits cadeaux à ouvrir</h2>
+      <p class="intro">Choisis-les dans l’ordre que tu veux. Chaque boîte cache une pensée pour toi.</p>
+      <div class="surprises">
+        <button class="tile" data-message="Ton sourire a ce petit quelque chose qui rend les journées plus légères. Garde-le précieusement — il te va tellement bien."><span class="icon">🎁</span><strong>Un compliment</strong><span>À ouvrir quand tu veux</span></button>
+        <button class="tile" data-message="Pour ta journée : une pause rien qu’à toi, ta chanson préférée, quelque chose de bon à manger… et zéro obligation d’être raisonnable sur le gâteau ! 🍰"><span class="icon">🎂</span><strong>Un vœu gourmand</strong><span>Attention, ceci peut donner faim</span></button>
+        <button class="tile" data-message="Je te souhaite une année remplie de belles découvertes, de petites victoires et de personnes qui te font du bien. J’espère que l’une de ces surprises en fera partie. 🌷"><span class="icon">💌</span><strong>Un vœu pour l’année</strong><span>Un peu de douceur à emporter</span></button>
+      </div>
+      <div class="reveal-note" id="note" aria-live="polite">Choisis une boîte pour découvrir son message 💝</div>
+    </section>
+    <section class="final hidden" id="final-section" aria-labelledby="final-heading">
+      <div class="final-card">
+        <div class="eyebrow">La dernière surprise</div>
+        <h2 id="final-heading">Un dernier petit souhait…</h2>
+        <p>On ne s’est pas encore rencontrés en vrai, mais j’apprécie nos échanges en ligne et j’avais envie de te faire cette petite surprise. J’espère que ta journée sera remplie de sourires, de douceur et d’un très bon gâteau. Qui sait, peut-être qu’on pourra célébrer ça en vrai un de ces jours. 😊</p>
+        <div class="signature">Très joyeux anniversaire ✨</div>
+      </div>
+      <div class="tiny">Fait avec le sourire, spécialement pour Charline</div>
+    </section>
+  </main>
+  <script>
+    const $=s=>document.querySelector(s), show=e=>e.classList.remove('hidden');
+    $('#start').addEventListener('click',()=>{show($('#letter-section'));$('#letter-section').scrollIntoView({behavior:'smooth'});});
+    $('#envelope').addEventListener('click',()=>{const e=$('#envelope');e.classList.add('open');show($('#letter-copy'));show($('#to-gifts'));});
+    $('#to-gifts').addEventListener('click',()=>{show($('#gift-section'));$('#gift-section').scrollIntoView({behavior:'smooth'});});
+    let opened=0;
+    document.querySelectorAll('.tile').forEach(tile=>tile.addEventListener('click',()=>{if(!tile.classList.contains('opened'))opened++;tile.classList.add('opened');$('#note').textContent=tile.dataset.message;if(opened===3){setTimeout(()=>{show($('#final-section'));$('#final-section').scrollIntoView({behavior:'smooth'});confetti();},750);}}));
+    function confetti(){const symbols=['✨','💗','🌸','✦','💕'];for(let i=0;i<34;i++){const el=document.createElement('span');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*18)+'px';el.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),5500);}}
+  </script>
+</body>
+</html>
+
